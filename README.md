@@ -102,3 +102,4 @@ If you are in a situation where you would like to license the code under the New
 
 The original authors, Tom Roberts and Malcolm Slaney could not be reached for license concerns but it has departed significantly.
 
+AI Contributions are prohibited.  I do not accept regular PRs for this project.  If there are bugs, please file an issue.
